@@ -1,0 +1,10 @@
+```
+# Kubernetes manifests - keep source files but ignore potential build artifacts
+*.yaml
+*.yml
+!manifests/
+
+# If there are any temporary kubectl or helm files
+.kube/
+.helm/
+```
